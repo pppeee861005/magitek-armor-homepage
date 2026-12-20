@@ -1,0 +1,25 @@
+# 影片製作與大型檔案
+video_build/
+*.mp4
+*.pdf
+*.html
+
+# 不需要部署的參考/舊檔
+agy_cli_desk.MD
+my_homepage.py
+提示詞_部暑homepage.MD
+/23985d2e268cf5ec658329fdad1g1fv5.jpg
+
+# Python 與環境變數
+__pycache__/
+*.py[cod]
+*.env
+.env
+.venv/
+venv/
+
+# Vercel 與系統暫存
+.vercel/
+.DS_Store
+Thumbs.db
+*.tmp
